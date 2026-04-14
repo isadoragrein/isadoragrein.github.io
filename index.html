@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>pra você 💌</title>
+  <style>
+    body {
+      background: linear-gradient(black, #1a1a1a);
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    button {
+      background: pink;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: hotpink;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>se você abriu isso...</h1>
+<p>é porque eu gosto muito de você 🥺</p>
+
+<button onclick="mostrarMensagem()">clica aqui 💗</button>
+
+<p id="msg" style="margin-top:30px; font-size:20px;"></p>
+
+<script>
+function mostrarMensagem() {
+  document.getElementById("msg").innerHTML = "eu te amo mais do que consigo explicar 💌";
+}
+</script>
+
+</body>
+</html>
